@@ -2,7 +2,7 @@
 
 A REST API backend for a course listing web application, built with Node.js and Express, using Sequelize to connect to a MySQL/MariaDB database (deployed on Amazon RDS).
 
-> **Note:** This is the backend half of a two-repo project. The companion frontend repo (Vue) lives here: **[course-listing-frontend](LINK_TO_YOUR_FRONTEND_REPO)** — the two work together as a single application.
+> **Note:** This is the backend half of a two-repo project. The companion frontend repo (Vue) lives here: **[course-listing-frontend](https://github.com/chloewalkerrr/course-listing-frontend.git)** — the two work together as a single application.
 
 This was a **group project** built by a team of four as part of CMSC 4123 (Software Engineering IV), following Agile/Scrum methodology across three one-week sprints. We worked in feature branches off a shared `dev` branch, used pull requests to review each other's work, and set up GitHub Actions to auto-deploy to AWS on merge.
 
